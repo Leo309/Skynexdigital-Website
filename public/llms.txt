@@ -1,0 +1,23 @@
+# Skynex Digital
+
+> Skynex Digital is a growth consultancy in Vancouver, BC, Canada. It helps businesses get found in AI search engines such as ChatGPT, Perplexity and Google Gemini (generative engine optimization, or GEO), and builds the automation and data work behind that growth.
+
+Skynex Digital also builds GeoGrade (https://geograde.ai/), which checks whether AI assistants recommend a local business when people ask for a provider in their city.
+
+## Services
+
+- AI search and brand visibility: monitor how a brand appears in ChatGPT, Perplexity and Gemini, and improve it with GEO and SEO.
+- Growth and ad automation: AI-generated video content, ad placement at scale and conversion tracking.
+- Outreach and business development: prospect research, personalized outreach and pipeline management.
+- Data and workflow optimization: data pipelines, dashboards and workflow automation.
+
+## Pages
+
+- [Home](https://skynexdigital.com/): services, how GEO works and common questions
+- [Privacy](https://skynexdigital.com/privacy)
+- [Terms](https://skynexdigital.com/terms)
+
+## Related
+
+- [GeoGrade](https://geograde.ai/): AI search visibility for local businesses
+- [Hao Li](https://haoli.ai/): founder
