@@ -2,6 +2,11 @@ import '../styles/globals.css';
 import { Inter } from 'next/font/google';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
+import Script from 'next/script';
+
+// Google Analytics 4: property "skynexdigital.com" in the "Skynex Digital"
+// account. Public by design (it ships in every page), so it lives in code.
+const GA_MEASUREMENT_ID = 'G-BDC160S4W4';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
@@ -152,6 +157,14 @@ export default function RootLayout({
         <Header />
         <main className="flex-grow">{children}</main>
         <Footer />
+        {/* Loaded after the page is interactive so it never delays the first paint */}
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="afterInteractive" />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_MEASUREMENT_ID}');`}
+        </Script>
       </body>
     </html>
   );
