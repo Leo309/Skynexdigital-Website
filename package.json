@@ -1,6 +1,7 @@
 {
   "name": "skynex-website",
   "version": "1.0.0",
+  "packageManager": "pnpm@12.26.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
