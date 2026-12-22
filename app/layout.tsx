@@ -3,6 +3,7 @@ import { Inter } from 'next/font/google';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import Script from 'next/script';
+import { LINKEDIN_URL } from '../lib/constants';
 
 // Google Analytics 4: property "skynexdigital.com" in the "Skynex Digital"
 // account. Public by design (it ships in every page), so it lives in code.
@@ -60,9 +61,7 @@ const organizationSchema = {
   logo: 'https://skynexdigital.com/images/SKYNEX_500_BLUE.png',
   description: 'Data-driven growth consultancy specializing in AI search visibility (GEO/SEO), growth automation, and data analytics.',
   email: 'hello@skynexdigital.com',
-  sameAs: [
-    process.env.NEXT_PUBLIC_LINKEDIN_URL || 'https://linkedin.com/company/skynexdigital',
-  ],
+  sameAs: [LINKEDIN_URL],
   knowsAbout: [
     'Generative Engine Optimization',
     'AI Search Visibility',

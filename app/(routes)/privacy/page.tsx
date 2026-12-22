@@ -9,7 +9,7 @@ export default function PrivacyPolicyPage() {
       <h1 className="text-3xl font-semibold tracking-tight text-zinc-900 mb-2">
         Privacy Policy
       </h1>
-      <p className="text-sm text-zinc-400 mb-10">Last Updated: April 7, 2025</p>
+      <p className="text-sm text-zinc-500 mb-10">Last Updated: April 7, 2025</p>
 
       <div className="prose-custom">
         <h2>Introduction</h2>
