@@ -26,7 +26,7 @@ export const metadata = {
   openGraph: {
     title: 'SKYNEX DIGITAL — AI Search Visibility & Data-Driven Growth',
     description: 'We help brands get found in AI search engines. Monitor your visibility in ChatGPT, Perplexity, and Gemini — and turn data into growth.',
-    url: 'https://skynexdigital.com',
+    url: './',
     siteName: 'SKYNEX DIGITAL',
     locale: 'en-US',
     type: 'website',
@@ -37,7 +37,8 @@ export const metadata = {
     description: 'We help brands get found in AI search engines.',
   },
   alternates: {
-    canonical: 'https://skynexdigital.com',
+    // Relative, so each page points to its own URL instead of the homepage
+    canonical: './',
   },
   robots: {
     index: true,

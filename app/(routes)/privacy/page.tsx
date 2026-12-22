@@ -9,7 +9,7 @@ export default function PrivacyPolicyPage() {
       <h1 className="text-3xl font-semibold tracking-tight text-zinc-900 mb-2">
         Privacy Policy
       </h1>
-      <p className="text-sm text-zinc-500 mb-10">Last Updated: April 7, 2025</p>
+      <p className="text-sm text-zinc-500 mb-10">Last Updated: December 22, 2026</p>
 
       <div className="prose-custom">
         <h2>Introduction</h2>
@@ -24,7 +24,7 @@ export default function PrivacyPolicyPage() {
         <p>
           This Privacy Policy aims to give you information on how SKYNEX collects and processes
           your personal data through your use of this website and our services. If you have any
-          questions, please contact us at info@skynexdigital.com.
+          questions, please contact us at hello@skynexdigital.com.
         </p>
 
         <h2>2. The Data We Collect About You</h2>
@@ -42,10 +42,39 @@ export default function PrivacyPolicyPage() {
         <ul>
           <li><strong>Direct interactions</strong> — when you fill in forms or correspond with us.</li>
           <li><strong>Automated technologies</strong> — as you interact with our website.</li>
-          <li><strong>Third parties</strong> — from analytics providers and similar services.</li>
+          <li><strong>Third parties</strong> — from analytics providers such as Google Analytics (see Section 4).</li>
         </ul>
 
-        <h2>4. How We Use Your Personal Data</h2>
+        <h2>4. Cookies and Google Analytics</h2>
+        <p>
+          We use Google Analytics 4 to understand how visitors use this website, such as which
+          pages they view, how they found us, their approximate location, and the type of device
+          and browser they use. Google Analytics sets cookies in your browser (their names start
+          with &ldquo;_ga&rdquo;) to tell visitors apart, and Google processes this data on our behalf.
+        </p>
+        <p>
+          You can block or delete cookies in your browser settings, or install the{' '}
+          <a
+            href="https://tools.google.com/dlpage/gaoptout"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-zinc-900 underline"
+          >
+            Google Analytics opt-out add-on
+          </a>
+          . The website works without these cookies. To learn more, see{' '}
+          <a
+            href="https://policies.google.com/technologies/partner-sites"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-zinc-900 underline"
+          >
+            how Google uses data from sites that use its services
+          </a>
+          .
+        </p>
+
+        <h2>5. How We Use Your Personal Data</h2>
         <p>We will only use your personal data when the law allows us to, including:</p>
         <ul>
           <li>To perform a contract with you</li>
@@ -53,19 +82,19 @@ export default function PrivacyPolicyPage() {
           <li>To comply with a legal obligation</li>
         </ul>
 
-        <h2>5. Data Security</h2>
+        <h2>6. Data Security</h2>
         <p>
           We have put in place appropriate security measures to prevent your personal data from
           being accidentally lost, used or accessed in an unauthorized way.
         </p>
 
-        <h2>6. Data Retention</h2>
+        <h2>7. Data Retention</h2>
         <p>
           We will only retain your personal data for as long as necessary to fulfill the purposes
           we collected it for.
         </p>
 
-        <h2>7. Your Legal Rights</h2>
+        <h2>8. Your Legal Rights</h2>
         <p>Under certain circumstances, you have rights including:</p>
         <ul>
           <li>Request access to your personal data</li>
@@ -75,19 +104,19 @@ export default function PrivacyPolicyPage() {
           <li>Request transfer of your personal data</li>
           <li>Right to withdraw consent</li>
         </ul>
-        <p>To exercise any of these rights, contact us at info@skynexdigital.com.</p>
+        <p>To exercise any of these rights, contact us at hello@skynexdigital.com.</p>
 
-        <h2>8. Changes to This Privacy Policy</h2>
+        <h2>9. Changes to This Privacy Policy</h2>
         <p>
           We may update this Privacy Policy from time to time. We will notify you by posting
           the new Privacy Policy on this page.
         </p>
 
-        <h2>9. Contact Us</h2>
+        <h2>10. Contact Us</h2>
         <p>
           <strong>SKYNEX GLOBAL COMMERCE &amp; TECH INC.</strong>
           <br />
-          Email: info@skynexdigital.com
+          Email: hello@skynexdigital.com
         </p>
       </div>
     </article>

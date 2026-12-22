@@ -1,32 +1,27 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Page Not Found | SKYNEX DIGITAL',
+  // The root layout's title template adds the company name
+  title: 'Page Not Found',
   description: 'The page you are looking for does not exist.',
 };
 
 export default function NotFound() {
   return (
-    <div className="bg-skynex-dark min-h-[70vh] flex items-center relative overflow-hidden">
-      {/* Starfield */}
-      <div className="absolute inset-0 starfield opacity-50" />
-
-      <div className="container-custom text-center py-20 relative z-10">
-        <h1 className="text-7xl md:text-9xl font-display font-bold text-skynex-accent animate-glow-pulse mb-6">404</h1>
-        <h2 className="heading-lg text-white mb-4">Page Not Found</h2>
-        <p className="text-lg text-gray-400 mb-8 max-w-xl mx-auto">
-          The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.
-        </p>
-        <Link
-          href="/"
-          className="inline-flex items-center px-8 py-3 rounded-full bg-gradient-to-r from-emerald-500 to-cyan-500 text-white font-medium hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-300"
-        >
-          <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-          </svg>
-          Back to Home
-        </Link>
-      </div>
-    </div>
+    <section className="container-page pt-40 pb-24">
+      <p className="text-sm text-zinc-500 tracking-wide">404</p>
+      <h1 className="mt-4 text-4xl sm:text-5xl font-bold tracking-tight text-zinc-900">
+        Page not found
+      </h1>
+      <p className="mt-6 text-lg text-zinc-500 max-w-xl leading-relaxed">
+        This page may have moved or no longer exists.
+      </p>
+      <Link
+        href="/"
+        className="mt-10 inline-flex items-center px-5 py-2.5 text-sm font-medium text-white bg-zinc-900 rounded-lg hover:bg-zinc-700 transition-colors duration-200"
+      >
+        Back to home
+      </Link>
+    </section>
   );
 }

@@ -9,7 +9,7 @@ export default function TermsOfServicePage() {
       <h1 className="text-3xl font-semibold tracking-tight text-zinc-900 mb-2">
         Terms of Service
       </h1>
-      <p className="text-sm text-zinc-500 mb-10">Last Updated: April 7, 2025</p>
+      <p className="text-sm text-zinc-500 mb-10">Last Updated: December 22, 2026</p>
 
       <div className="prose-custom">
         <h2>1. Introduction</h2>
@@ -80,7 +80,7 @@ export default function TermsOfServicePage() {
         <p>
           <strong>SKYNEX GLOBAL COMMERCE &amp; TECH INC.</strong>
           <br />
-          Email: info@skynexdigital.com
+          Email: hello@skynexdigital.com
         </p>
       </div>
     </article>
