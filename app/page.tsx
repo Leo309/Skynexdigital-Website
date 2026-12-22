@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { LINKEDIN_URL } from '../lib/constants';
 
 function Reveal({ children, className = '', delay = 0 }: { children: React.ReactNode; className?: string; delay?: number }) {
   return (
@@ -271,7 +272,7 @@ export default function Home() {
                   <span className="text-sm font-medium">hello@skynexdigital.com</span>
                 </a>
                 <a
-                  href={process.env.NEXT_PUBLIC_LINKEDIN_URL || '#'}
+                  href={LINKEDIN_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 text-zinc-500 hover:text-zinc-900 transition-colors group"

@@ -49,7 +49,6 @@ Root layout defines `title.template: '%s | SKYNEX DIGITAL'`. `sitemap.ts` and `o
 ## Environment Variables
 
 In `.env.local`:
-- `NEXT_PUBLIC_LINKEDIN_URL` — LinkedIn profile link (used in homepage contact section)
 - `NEXT_PUBLIC_WEBSITE_URL` — Set in next.config.js as `https://skynexdigital.com`
 
 ## Conventions
