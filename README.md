@@ -20,7 +20,6 @@ SKYNEX builds AI-powered tools that automate repetitive marketing workflows. Fro
 ## Our Products
 
 - **GeoGrade.ai**: AI agent that simulates real users to check your brand's visibility in AI search tools like ChatGPT, Perplexity, and Gemini. Available at [geograde.ai](https://geograde.ai)
-- **CollabZen.ai**: Lightweight CRM for managing partnerships, collaborations, and campaigns. Available at [collabzen.ai](https://collabzen.ai)
 - **Real Return Analyzer**: Track inflation impact on purchasing power with data-driven insights.
 
 ## Local Development

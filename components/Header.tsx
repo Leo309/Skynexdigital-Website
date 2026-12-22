@@ -38,7 +38,7 @@ export default function Header() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-[13px] text-zinc-400 hover:text-zinc-900 transition-colors duration-200"
+                className="text-[13px] text-zinc-500 hover:text-zinc-900 transition-colors duration-200"
               >
                 {link.label}
               </a>
@@ -46,7 +46,7 @@ export default function Header() {
           </nav>
 
           <button
-            className="sm:hidden p-2 -mr-2 text-zinc-400 hover:text-zinc-900 transition-colors"
+            className="sm:hidden p-2 -mr-2 text-zinc-500 hover:text-zinc-900 transition-colors"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -66,7 +66,7 @@ export default function Header() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm text-zinc-400 hover:text-zinc-900 transition-colors py-1"
+                className="text-sm text-zinc-500 hover:text-zinc-900 transition-colors py-1"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {link.label}

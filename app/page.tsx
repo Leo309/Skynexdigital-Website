@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { LINKEDIN_URL } from '../lib/constants';
 
 function Reveal({ children, className = '', delay = 0 }: { children: React.ReactNode; className?: string; delay?: number }) {
   return (
@@ -27,7 +28,7 @@ const faqItems = [
   },
   {
     question: 'How do you monitor brand visibility in AI search?',
-    answer: 'We simulate real user queries across multiple AI platforms (ChatGPT, Perplexity, Gemini, and others) and analyze how your brand appears in the responses. This includes tracking brand mentions, sentiment, accuracy of information, and unwanted associations. We\'re also building GeoGrade.ai to make this process automated and measurable.',
+    answer: 'We simulate real user queries across multiple AI platforms (ChatGPT, Perplexity, Gemini, and others) and analyze how your brand appears in the responses. This includes tracking brand mentions, sentiment, accuracy of information, and unwanted associations. We also built GeoGrade.ai to make this process automated and measurable.',
   },
   {
     question: 'What kind of businesses do you work with?',
@@ -35,7 +36,7 @@ const faqItems = [
   },
   {
     question: 'What is GeoGrade.ai?',
-    answer: 'GeoGrade.ai is a product we\'re building that measures your brand\'s visibility across AI search platforms. It simulates real user queries, scores how visible your brand is, provides competitive analysis, and gives actionable recommendations to improve your AI search presence.',
+    answer: 'GeoGrade.ai is a product we built that measures your brand\'s visibility across AI search platforms. It simulates real user queries, scores how visible your brand is, provides competitive analysis, and gives actionable recommendations to improve your AI search presence.',
   },
 ];
 
@@ -68,7 +69,7 @@ export default function Home() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.4, delay: 0.1 }}
-            className="text-sm text-zinc-400 tracking-wide"
+            className="text-sm text-zinc-500 tracking-wide"
           >
             Data-driven growth consultancy
           </motion.p>
@@ -110,7 +111,7 @@ export default function Home() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
               </svg>
             </a>
-            <a href="#services" className="text-sm text-zinc-400 hover:text-zinc-900 transition-colors duration-200">
+            <a href="#services" className="text-sm text-zinc-500 hover:text-zinc-900 transition-colors duration-200">
               What we do
             </a>
           </motion.div>
@@ -121,7 +122,7 @@ export default function Home() {
       <section id="services" className="scroll-mt-20 border-t border-zinc-100">
         <div className="max-w-4xl mx-auto px-6 py-24">
           <Reveal>
-            <p className="text-sm text-zinc-400 tracking-wide">What We Do</p>
+            <p className="text-sm text-zinc-500 tracking-wide">What We Do</p>
             <h2 className="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900">
               Full-stack growth, powered by AI
             </h2>
@@ -132,7 +133,7 @@ export default function Home() {
               <Reveal key={svc.title} delay={i * 0.08}>
                 <div className="group">
                   <div className="flex items-start gap-4">
-                    <span className="mt-1 flex items-center justify-center w-7 h-7 rounded-full bg-zinc-100 text-zinc-500 text-xs font-semibold group-hover:bg-zinc-900 group-hover:text-white transition-colors duration-300">
+                    <span className="mt-1 shrink-0 flex items-center justify-center w-7 h-7 rounded-full bg-zinc-100 text-zinc-600 text-xs font-semibold group-hover:bg-zinc-900 group-hover:text-white transition-colors duration-300">
                       {String(i + 1).padStart(2, '0')}
                     </span>
                     <div>
@@ -153,7 +154,7 @@ export default function Home() {
           <Reveal>
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 p-8 sm:p-10 rounded-2xl bg-zinc-50 border border-zinc-100">
               <div>
-                <p className="text-xs font-semibold text-zinc-400 uppercase tracking-widest">Our Product</p>
+                <p className="text-xs font-semibold text-zinc-500 uppercase tracking-widest">Our Product</p>
                 <h2 className="mt-2 text-2xl font-bold tracking-tight text-zinc-900">GeoGrade.ai</h2>
                 <p className="mt-3 text-sm text-zinc-500 leading-relaxed max-w-md">
                   We built GeoGrade.ai to make AI search visibility measurable.
@@ -181,7 +182,7 @@ export default function Home() {
       <section className="scroll-mt-20">
         <div className="max-w-4xl mx-auto px-6 py-24">
           <Reveal>
-            <p className="text-xs font-semibold text-zinc-400 uppercase tracking-widest">FAQ</p>
+            <p className="text-xs font-semibold text-zinc-500 uppercase tracking-widest">FAQ</p>
             <h2 className="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900">
               Frequently asked questions
             </h2>
@@ -193,7 +194,7 @@ export default function Home() {
                 <details className="group py-5">
                   <summary className="flex items-center justify-between cursor-pointer text-[15px] font-medium text-zinc-900 hover:text-zinc-600 transition-colors list-none [&::-webkit-details-marker]:hidden">
                     {item.question}
-                    <svg className="w-4 h-4 text-zinc-400 group-open:rotate-45 transition-transform duration-200 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                    <svg className="w-4 h-4 text-zinc-500 group-open:rotate-45 transition-transform duration-200 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
                     </svg>
                   </summary>
@@ -233,7 +234,7 @@ export default function Home() {
         <div className="max-w-4xl mx-auto px-6 py-24">
           <div className="grid sm:grid-cols-2 gap-16">
             <Reveal>
-              <p className="text-sm text-zinc-400 tracking-wide">About</p>
+              <p className="text-sm text-zinc-500 tracking-wide">About</p>
               <div className="mt-4 space-y-4 text-[15px] text-zinc-500 leading-relaxed">
                 <p>
                   SKYNEX DIGITAL is a data-driven growth consultancy. We help
@@ -243,21 +244,17 @@ export default function Home() {
                   through data.
                 </p>
                 <p>
-                  We also build our own tools —{' '}
+                  We also build our own product,{' '}
                   <a href="https://geograde.ai" target="_blank" rel="noopener noreferrer" className="text-zinc-900 underline decoration-zinc-300 hover:decoration-zinc-900 transition-colors">
                     GeoGrade.ai
                   </a>
-                  {' '}and{' '}
-                  <a href="https://collabzen.ai" target="_blank" rel="noopener noreferrer" className="text-zinc-900 underline decoration-zinc-300 hover:decoration-zinc-900 transition-colors">
-                    CollabZen.ai
-                  </a>
-                  {' '}— to solve the problems we see in the field.
+                  , to solve the problems we see in the field.
                 </p>
               </div>
             </Reveal>
 
             <Reveal delay={0.1}>
-              <p className="text-sm text-zinc-400 tracking-wide">Get in touch</p>
+              <p className="text-sm text-zinc-500 tracking-wide">Get in touch</p>
               <div className="mt-4 space-y-5">
                 <a
                   href="mailto:hello@skynexdigital.com"
@@ -271,7 +268,7 @@ export default function Home() {
                   <span className="text-sm font-medium">hello@skynexdigital.com</span>
                 </a>
                 <a
-                  href={process.env.NEXT_PUBLIC_LINKEDIN_URL || '#'}
+                  href={LINKEDIN_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 text-zinc-500 hover:text-zinc-900 transition-colors group"
