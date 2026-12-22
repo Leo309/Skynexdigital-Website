@@ -13,10 +13,11 @@ export default function Header() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  // Start with "/" so the links also work from pages other than the homepage
   const navLinks = [
-    { href: '#services', label: 'Services' },
-    { href: '#geograde', label: 'GeoGrade.ai' },
-    { href: '#contact', label: 'Contact' },
+    { href: '/#services', label: 'Services' },
+    { href: '/#geograde', label: 'GeoGrade.ai' },
+    { href: '/#contact', label: 'Contact' },
   ];
 
   return (
@@ -35,13 +36,13 @@ export default function Header() {
 
           <nav className="hidden sm:flex items-center gap-8">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
                 href={link.href}
                 className="text-[13px] text-zinc-500 hover:text-zinc-900 transition-colors duration-200"
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
           </nav>
 
@@ -63,14 +64,14 @@ export default function Header() {
         {isMenuOpen && (
           <nav className="sm:hidden pb-4 pt-2 flex flex-col gap-3 border-t border-zinc-100">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
                 href={link.href}
                 className="text-sm text-zinc-500 hover:text-zinc-900 transition-colors py-1"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
           </nav>
         )}
