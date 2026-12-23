@@ -13,8 +13,11 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const metadata = {
   icons: {
-    icon: '/images/SKYNEX_500_BLUE.png',
-    apple: '/images/SKYNEX_500_BLUE.png',
+    icon: [
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/images/icon-192.png', type: 'image/png', sizes: '192x192' },
+    ],
+    apple: '/images/apple-icon-180.png',
   },
   title: {
     template: '%s | SKYNEX DIGITAL',
