@@ -59,4 +59,5 @@ In `.env.local`:
 - Git commits follow conventional format: `feat:`, `fix:`, `docs:`, etc.
 - `next.config.js` adds security headers and strips console logs in production
 - This is the company's site, not a product landing page. GeoGrade and other products get a card each; their sales copy belongs on their own sites
+- Keep the page minimal and text-led. Do not place the blue cloud logo on it (the wordmark in the header is enough)
 - Use "we" or company name in copy — position as a small professional team, not a one-person shop

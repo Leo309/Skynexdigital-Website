@@ -64,8 +64,8 @@ export default function Home() {
   return (
     <>
       {/* ── Hero ── */}
-      <section className="container-page pt-32 pb-20 sm:pt-44 sm:pb-28 grid md:grid-cols-[1.7fr_1fr] gap-12 items-center">
-        <div>
+      <section className="container-page pt-32 pb-20 sm:pt-44 sm:pb-28">
+        <div className="max-w-3xl">
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-zinc-900 leading-[1.1] text-balance">
             We build the AI tools and automations that help businesses grow.
           </h1>
@@ -84,18 +84,6 @@ export default function Home() {
               See our products
             </a>
           </div>
-        </div>
-
-        {/* The logo file has empty space at the bottom, so the box crops it */}
-        <div className="hidden md:block relative w-full max-w-[300px] aspect-[5/4] ml-auto overflow-hidden">
-          <Image
-            src="/images/SKYNEX_500_BLUE.png"
-            alt="Skynex logo"
-            fill
-            priority
-            sizes="300px"
-            className="object-cover object-top"
-          />
         </div>
       </section>
 
