@@ -23,7 +23,7 @@ No test framework is configured.
 
 ### Routing (App Router)
 
-- `app/page.tsx` — Single-page homepage with 5 sections: Hero, Core Service, Also, GeoGrade.ai, About + Contact
+- `app/page.tsx` — Single-page homepage with 5 sections: Hero, Services, Products, FAQ, Contact + founder
 - `app/(routes)/privacy/` — Privacy policy
 - `app/(routes)/terms/` — Terms of service
 - No API routes, no blog, no separate product/about/contact pages
@@ -31,14 +31,14 @@ No test framework is configured.
 ### Components
 
 Only two components:
-- `components/Header.tsx` — Client component. Sticky header with wordmark + anchor nav links (Services, GeoGrade.ai, Contact). Mobile hamburger menu.
+- `components/Header.tsx` — Client component. Sticky header with wordmark + anchor nav links (Services, Products, Contact). Mobile hamburger menu.
 - `components/Footer.tsx` — Server component. Minimal: copyright + Privacy/Terms links.
 
 ### Styling
 
 - **Tailwind CSS** (no dark mode — light-only)
 - **Accent color**: `#2563EB` (blue) defined in `tailwind.config.js`
-- **Custom utility**: `.container-page` (max-w-3xl, centered, px-6) and `.prose-custom` (for legal page typography)
+- **Custom utility**: `.container-page` (max-w-5xl, centered, px-6) and `.prose-custom` (for legal page typography)
 - No animations, no glassmorphism, no gradients
 - **Font**: Inter only (via `next/font/google`)
 
@@ -58,4 +58,5 @@ In `.env.local`:
 - Components use PascalCase filenames
 - Git commits follow conventional format: `feat:`, `fix:`, `docs:`, etc.
 - `next.config.js` adds security headers and strips console logs in production
+- This is the company's site, not a product landing page. GeoGrade and other products get a card each; their sales copy belongs on their own sites
 - Use "we" or company name in copy — position as a small professional team, not a one-person shop

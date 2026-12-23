@@ -1,213 +1,165 @@
-'use client';
-
-import { motion } from 'framer-motion';
+import Image from 'next/image';
 import { LINKEDIN_URL } from '../lib/constants';
-
-function Reveal({ children, className = '', delay = 0 }: { children: React.ReactNode; className?: string; delay?: number }) {
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-40px' }}
-      transition={{ duration: 0.5, delay, ease: [0.25, 0.46, 0.45, 0.94] }}
-      className={className}
-    >
-      {children}
-    </motion.div>
-  );
-}
-
-const faqItems = [
-  {
-    question: 'What is GEO (Generative Engine Optimization)?',
-    answer: 'GEO is the practice of optimizing your brand\'s presence in AI-powered search engines like ChatGPT, Perplexity, and Google Gemini. Unlike traditional SEO which focuses on ranking in search results, GEO ensures your brand is accurately represented when AI generates answers to user queries.',
-  },
-  {
-    question: 'How is GEO different from traditional SEO?',
-    answer: 'Traditional SEO optimizes for search engine result pages (SERPs) — getting your website to rank higher in Google. GEO optimizes for AI-generated answers — making sure AI search engines mention your brand correctly and favorably when users ask questions. Both are important, and they complement each other.',
-  },
-  {
-    question: 'How do you monitor brand visibility in AI search?',
-    answer: 'We simulate real user queries across multiple AI platforms (ChatGPT, Perplexity, Gemini, and others) and analyze how your brand appears in the responses. This includes tracking brand mentions, sentiment, accuracy of information, and unwanted associations. We also built GeoGrade.ai to make this process automated and measurable.',
-  },
-  {
-    question: 'What kind of businesses do you work with?',
-    answer: 'We work with businesses of all sizes that care about how they appear in AI search results — from DTC brands looking to increase visibility, to enterprises wanting to monitor and protect their brand reputation in the AI era. If AI search engines are talking about your industry, you should know what they\'re saying about you.',
-  },
-  {
-    question: 'What is GeoGrade.ai?',
-    answer: 'GeoGrade.ai is a product we built that measures your brand\'s visibility across AI search platforms. It simulates real user queries, scores how visible your brand is, provides competitive analysis, and gives actionable recommendations to improve your AI search presence.',
-  },
-];
 
 const services = [
   {
-    title: 'AI Search & Brand Visibility',
-    desc: 'Monitor how your brand appears in ChatGPT, Perplexity, and Gemini. Detect unwanted associations. Optimize for both AI-generated answers (GEO) and traditional search (SEO).',
+    title: 'AI search and brand visibility',
+    desc: 'We track how ChatGPT, Perplexity and Gemini describe your brand, fix the pages behind their mistakes, and work on how often you come up in AI answers and in Google.',
   },
   {
-    title: 'Growth & Ad Automation',
-    desc: 'AI-generated video content, automated ad placement at scale, and conversion tracking. Turn AI tools into a customer acquisition engine.',
+    title: 'Growth and ad automation',
+    desc: 'AI-generated video ads, placement at scale, and conversion tracking that shows which ones bring in customers.',
   },
   {
-    title: 'Outreach & Business Development',
-    desc: 'Identify high-fit prospects with AI, automate personalized outreach, and build a pipeline from first touch to closed deal.',
+    title: 'Outreach and business development',
+    desc: 'We find prospects that fit, automate personalized outreach, and build the pipeline from first message to closed deal.',
   },
   {
-    title: 'Data & Workflow Optimization',
-    desc: 'Automated data pipelines, dashboards, and n8n workflows. Turn raw data into clear insights that drive decisions.',
+    title: 'Data and workflow automation',
+    desc: 'Data pipelines, dashboards and n8n workflows that replace manual reporting and give your team numbers it can act on.',
   },
 ];
+
+const products = [
+  {
+    name: 'GeoGrade',
+    url: 'https://geograde.ai',
+    domain: 'geograde.ai',
+    image: '/images/product-geograde.jpg',
+    desc: 'Shows local businesses whether AI assistants recommend them or a competitor.',
+  },
+  {
+    name: 'Paper Rich',
+    url: 'https://paperrich.app',
+    domain: 'paperrich.app',
+    image: '/images/product-paperrich.jpg',
+    desc: 'Checks whether an investment really made you money once inflation is counted.',
+  },
+];
+
+const faqItems = [
+  {
+    question: 'What does Skynex Digital do?',
+    answer: 'Skynex Digital is a growth consultancy in Vancouver, BC. We work on four things: AI search visibility, ad automation, outreach, and data and workflow automation. We also build and run our own software products.',
+  },
+  {
+    question: 'What kind of businesses do you work with?',
+    answer: 'Businesses of all sizes, from local companies and consumer brands to larger organizations that want to automate manual work or understand how AI describes them.',
+  },
+  {
+    question: 'What is GEO (Generative Engine Optimization)?',
+    answer: 'GEO is the work of getting a business mentioned, and described correctly, when people ask AI assistants like ChatGPT, Perplexity and Google Gemini for a recommendation. SEO helps a website rank in a list of search results. GEO helps the business get named in the answer itself.',
+  },
+  {
+    question: 'How is GeoGrade related to Skynex Digital?',
+    answer: 'GeoGrade is a product we built and run. It measures how often AI assistants recommend a local business. You can use it on its own, or work with us directly on the wider picture.',
+  },
+];
+
+const textLinkClass =
+  'text-zinc-900 underline decoration-zinc-300 underline-offset-4 hover:decoration-zinc-900 transition-colors';
+const h2Class = 'text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900 text-balance';
 
 export default function Home() {
   return (
     <>
       {/* ── Hero ── */}
-      <section className="pt-40 pb-24 sm:pt-48 sm:pb-32">
-        <div className="max-w-4xl mx-auto px-6">
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.4, delay: 0.1 }}
-            className="text-sm text-zinc-500 tracking-wide"
-          >
-            Data-driven growth consultancy
-          </motion.p>
-
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2, ease: [0.25, 0.46, 0.45, 0.94] }}
-            className="mt-4 text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight text-zinc-900 leading-[1.1]"
-          >
-            We help brands grow with
-            <br />
-            data, AI, and automation.
-          </motion.h1>
-
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, delay: 0.35 }}
-            className="mt-6 text-lg text-zinc-500 max-w-xl leading-relaxed"
-          >
-            SKYNEX DIGITAL combines GEO, SEO, AI tools, and analytics to make
-            your brand more visible, your marketing more efficient, and your growth
-            more predictable.
-          </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, delay: 0.45 }}
-            className="mt-10 flex items-center gap-6"
-          >
+      <section className="container-page pt-32 pb-20 sm:pt-44 sm:pb-28 grid md:grid-cols-[1.7fr_1fr] gap-12 items-center">
+        <div>
+          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-zinc-900 leading-[1.1] text-balance">
+            We build the AI tools and automations that help businesses grow.
+          </h1>
+          <p className="mt-6 text-lg text-zinc-600 max-w-xl leading-relaxed">
+            Skynex Digital is a growth consultancy in Vancouver, BC. We help companies get found in
+            AI search, automate their marketing, and put their data to use. We also make products of our own.
+          </p>
+          <div className="mt-9 flex items-center gap-6">
             <a
               href="#contact"
-              className="inline-flex items-center px-5 py-2.5 text-sm font-medium text-white bg-zinc-900 rounded-lg hover:bg-zinc-700 transition-colors duration-200"
+              className="inline-flex items-center px-5 py-3 text-[15px] font-medium text-white bg-zinc-900 rounded-lg hover:bg-zinc-700 transition-colors duration-200"
             >
               Get in touch
-              <svg className="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-              </svg>
             </a>
-            <a href="#services" className="text-sm text-zinc-500 hover:text-zinc-900 transition-colors duration-200">
-              What we do
+            <a href="#products" className={`text-[15px] ${textLinkClass}`}>
+              See our products
             </a>
-          </motion.div>
+          </div>
+        </div>
+
+        {/* The logo file has empty space at the bottom, so the box crops it */}
+        <div className="hidden md:block relative w-full max-w-[300px] aspect-[5/4] ml-auto overflow-hidden">
+          <Image
+            src="/images/SKYNEX_500_BLUE.png"
+            alt="Skynex logo"
+            fill
+            priority
+            sizes="300px"
+            className="object-cover object-top"
+          />
         </div>
       </section>
 
       {/* ── Services ── */}
-      <section id="services" className="scroll-mt-20 border-t border-zinc-100">
-        <div className="max-w-4xl mx-auto px-6 py-24">
-          <Reveal>
-            <p className="text-sm text-zinc-500 tracking-wide">What We Do</p>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900">
-              Full-stack growth, powered by AI
-            </h2>
-          </Reveal>
-
-          <div className="mt-14 grid sm:grid-cols-2 gap-x-12 gap-y-14">
-            {services.map((svc, i) => (
-              <Reveal key={svc.title} delay={i * 0.08}>
-                <div className="group">
-                  <div className="flex items-start gap-4">
-                    <span className="mt-1 shrink-0 flex items-center justify-center w-7 h-7 rounded-full bg-zinc-100 text-zinc-600 text-xs font-semibold group-hover:bg-zinc-900 group-hover:text-white transition-colors duration-300">
-                      {String(i + 1).padStart(2, '0')}
-                    </span>
-                    <div>
-                      <h3 className="text-[15px] font-semibold text-zinc-900">{svc.title}</h3>
-                      <p className="mt-2 text-sm text-zinc-500 leading-relaxed">{svc.desc}</p>
-                    </div>
-                  </div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── GeoGrade.ai ── */}
-      <section id="geograde" className="scroll-mt-20 border-t border-zinc-100">
-        <div className="max-w-4xl mx-auto px-6 py-24">
-          <Reveal>
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-6 p-8 sm:p-10 rounded-2xl bg-zinc-50 border border-zinc-100">
-              <div>
-                <p className="text-xs font-semibold text-zinc-500 uppercase tracking-widest">Our Product</p>
-                <h2 className="mt-2 text-2xl font-bold tracking-tight text-zinc-900">GeoGrade.ai</h2>
-                <p className="mt-3 text-sm text-zinc-500 leading-relaxed max-w-md">
-                  We built GeoGrade.ai to make AI search visibility measurable.
-                  It scores how visible your brand is across AI platforms — so you
-                  know exactly where you stand.
-                </p>
+      <section id="services" className="scroll-mt-16 border-t border-zinc-100">
+        <div className="container-page py-20 sm:py-24">
+          <h2 className={h2Class}>What we do</h2>
+          <div className="mt-10 grid sm:grid-cols-2 gap-x-16 gap-y-10">
+            {services.map((svc) => (
+              <div key={svc.title}>
+                <h3 className="text-lg font-semibold text-zinc-900">{svc.title}</h3>
+                <p className="mt-2 text-[15px] text-zinc-600 leading-relaxed">{svc.desc}</p>
               </div>
-              <a
-                href="https://geograde.ai"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center px-5 py-2.5 text-sm font-medium text-zinc-900 bg-white border border-zinc-200 rounded-lg hover:border-zinc-900 transition-colors duration-200 shrink-0"
-              >
-                Visit GeoGrade.ai
-                <svg className="ml-2 w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
-                </svg>
-              </a>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* ── FAQ — structured data for GEO ── */}
-      <section className="scroll-mt-20">
-        <div className="max-w-4xl mx-auto px-6 py-24">
-          <Reveal>
-            <p className="text-xs font-semibold text-zinc-500 uppercase tracking-widest">FAQ</p>
-            <h2 className="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900">
-              Frequently asked questions
-            </h2>
-          </Reveal>
-
-          <div className="mt-10 space-y-0 divide-y divide-zinc-200">
-            {faqItems.map((item, i) => (
-              <Reveal key={i} delay={i * 0.08}>
-                <details className="group py-5">
-                  <summary className="flex items-center justify-between cursor-pointer text-[15px] font-medium text-zinc-900 hover:text-zinc-600 transition-colors list-none [&::-webkit-details-marker]:hidden">
-                    {item.question}
-                    <svg className="w-4 h-4 text-zinc-500 group-open:rotate-45 transition-transform duration-200 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-                    </svg>
-                  </summary>
-                  <p className="mt-3 text-sm text-zinc-500 leading-relaxed pr-8">
-                    {item.answer}
-                  </p>
-                </details>
-              </Reveal>
             ))}
           </div>
         </div>
+      </section>
 
-        {/* FAQ Schema */}
+      {/* ── Products ── */}
+      <section id="products" className="scroll-mt-16 bg-zinc-50 border-y border-zinc-100">
+        <div className="container-page py-20 sm:py-24">
+          <h2 className={h2Class}>Products we’ve built</h2>
+          <div className="mt-10 grid md:grid-cols-2 gap-x-10 gap-y-14">
+            {products.map((product) => (
+              <a key={product.name} href={product.url} target="_blank" rel="noopener noreferrer" className="group block">
+                <Image
+                  src={product.image}
+                  alt={`${product.name} homepage`}
+                  width={1280}
+                  height={800}
+                  sizes="(min-width: 768px) 470px, 100vw"
+                  className="w-full h-auto rounded-lg border border-zinc-200"
+                />
+                <h3 className="mt-5 text-lg font-semibold text-zinc-900">{product.name}</h3>
+                <p className="mt-1 text-[15px] text-zinc-600 leading-relaxed">{product.desc}</p>
+                <p className="mt-3 text-[15px]">
+                  <span className="text-zinc-900 underline decoration-zinc-300 underline-offset-4 group-hover:decoration-zinc-900 transition-colors">
+                    {product.domain}
+                  </span>
+                </p>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── FAQ ── */}
+      <section className="container-page py-20 sm:py-24 grid lg:grid-cols-[1fr_2fr] gap-8">
+        <h2 className={h2Class}>Common questions</h2>
+        <div className="divide-y divide-zinc-200">
+          {faqItems.map((item) => (
+            <details key={item.question} className="group py-5 first:pt-1">
+              <summary className="flex items-center justify-between cursor-pointer font-medium text-zinc-900 hover:text-zinc-600 transition-colors list-none [&::-webkit-details-marker]:hidden">
+                {item.question}
+                <svg aria-hidden="true" className="w-4 h-4 text-zinc-500 group-open:rotate-45 transition-transform duration-200 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                </svg>
+              </summary>
+              <p className="mt-3 text-[15px] text-zinc-600 leading-relaxed pr-8">{item.answer}</p>
+            </details>
+          ))}
+        </div>
+
+        {/* Same questions as structured data, for search engines and AI assistants */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -217,71 +169,50 @@ export default function Home() {
               mainEntity: faqItems.map((item) => ({
                 '@type': 'Question',
                 name: item.question,
-                acceptedAnswer: {
-                  '@type': 'Answer',
-                  text: item.answer,
-                },
+                acceptedAnswer: { '@type': 'Answer', text: item.answer },
               })),
             }),
           }}
         />
       </section>
 
-      <hr className="border-zinc-200" />
-
       {/* ── About + Contact ── */}
-      <section id="contact" className="scroll-mt-20 border-t border-zinc-100">
-        <div className="max-w-4xl mx-auto px-6 py-24">
-          <div className="grid sm:grid-cols-2 gap-16">
-            <Reveal>
-              <p className="text-sm text-zinc-500 tracking-wide">About</p>
-              <div className="mt-4 space-y-4 text-[15px] text-zinc-500 leading-relaxed">
-                <p>
-                  SKYNEX DIGITAL is a data-driven growth consultancy. We help
-                  businesses understand and improve how they show up across AI search
-                  engines through GEO (Generative Engine Optimization) and SEO,
-                  optimize their marketing with automation, and make smarter decisions
-                  through data.
-                </p>
-                <p>
-                  We also build our own product,{' '}
-                  <a href="https://geograde.ai" target="_blank" rel="noopener noreferrer" className="text-zinc-900 underline decoration-zinc-300 hover:decoration-zinc-900 transition-colors">
-                    GeoGrade.ai
-                  </a>
-                  , to solve the problems we see in the field.
-                </p>
-              </div>
-            </Reveal>
+      <section id="contact" className="scroll-mt-16 bg-zinc-50 border-t border-zinc-100">
+        <div className="container-page py-20 sm:py-24 grid lg:grid-cols-2 gap-14 lg:gap-16">
+          <div>
+            <h2 className={h2Class}>Tell us what you’re working on</h2>
+            <p className="mt-6 text-lg">
+              <a href="mailto:hello@skynexdigital.com" className={textLinkClass}>
+                hello@skynexdigital.com
+              </a>
+            </p>
+            <p className="mt-3 text-[15px]">
+              <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className={textLinkClass}>
+                Skynex Digital on LinkedIn
+              </a>
+            </p>
+          </div>
 
-            <Reveal delay={0.1}>
-              <p className="text-sm text-zinc-500 tracking-wide">Get in touch</p>
-              <div className="mt-4 space-y-5">
-                <a
-                  href="mailto:hello@skynexdigital.com"
-                  className="flex items-center gap-3 text-zinc-500 hover:text-zinc-900 transition-colors group"
-                >
-                  <span className="w-9 h-9 rounded-full bg-zinc-100 group-hover:bg-zinc-900 group-hover:text-white flex items-center justify-center transition-colors duration-300">
-                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
-                    </svg>
-                  </span>
-                  <span className="text-sm font-medium">hello@skynexdigital.com</span>
+          <div className="flex flex-col sm:flex-row gap-6">
+            <Image
+              src="/images/hao-li.png"
+              alt="Hao Li"
+              width={96}
+              height={96}
+              className="w-24 h-24 shrink-0 rounded-full bg-zinc-200 object-cover"
+            />
+            <div>
+              <h3 className="text-lg font-semibold text-zinc-900">Hao Li, founder</h3>
+              <p className="mt-2 text-[15px] text-zinc-600 leading-relaxed">
+                Hao started Skynex Digital in Vancouver to build practical AI and data tools for
+                businesses.
+              </p>
+              <p className="mt-3 text-[15px]">
+                <a href="https://haoli.ai" target="_blank" rel="noopener noreferrer" className={textLinkClass}>
+                  More about Hao
                 </a>
-                <a
-                  href={LINKEDIN_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-zinc-500 hover:text-zinc-900 transition-colors group"
-                >
-                  <span className="w-9 h-9 rounded-full bg-zinc-100 group-hover:bg-zinc-900 group-hover:text-white flex items-center justify-center transition-colors duration-300">
-                    <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                    </svg>
-                  </span>
-                  <span className="text-sm font-medium">LinkedIn</span>
-                </a>
-              </div>
-            </Reveal>
+              </p>
+            </div>
           </div>
         </div>
       </section>

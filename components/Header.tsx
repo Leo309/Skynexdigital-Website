@@ -16,7 +16,7 @@ export default function Header() {
   // Start with "/" so the links also work from pages other than the homepage
   const navLinks = [
     { href: '/#services', label: 'Services' },
-    { href: '/#geograde', label: 'GeoGrade.ai' },
+    { href: '/#products', label: 'Products' },
     { href: '/#contact', label: 'Contact' },
   ];
 
@@ -28,7 +28,7 @@ export default function Header() {
           : 'bg-transparent'
       }`}
     >
-      <div className="max-w-4xl mx-auto px-6">
+      <div className="container-page">
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="text-[15px] font-bold tracking-wider text-zinc-900">
             SKYNEX DIGITAL
