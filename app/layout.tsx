@@ -62,7 +62,7 @@ const organizationSchema = {
   '@type': 'Organization',
   name: 'SKYNEX DIGITAL',
   url: 'https://skynexdigital.com',
-  logo: 'https://skynexdigital.com/images/SKYNEX_500_BLUE.png',
+  logo: 'https://skynexdigital.com/images/logo-512.png',
   description: 'Growth consultancy in Vancouver, BC that builds AI tools and automations for businesses: AI search visibility, ad automation, outreach, and data workflows.',
   email: 'hello@skynexdigital.com',
   address: {
