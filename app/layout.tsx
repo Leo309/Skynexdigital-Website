@@ -18,14 +18,14 @@ export const metadata = {
   },
   title: {
     template: '%s | SKYNEX DIGITAL',
-    default: 'SKYNEX DIGITAL — AI Search Visibility & Data-Driven Growth',
+    default: 'SKYNEX DIGITAL — AI Tools & Automation for Business Growth',
   },
-  description: 'SKYNEX DIGITAL helps brands get found in AI search engines. We monitor your visibility across ChatGPT, Perplexity, and Gemini — and turn data into growth.',
+  description: 'Skynex Digital is a growth consultancy in Vancouver, BC. We help companies get found in AI search, automate their marketing, and put their data to use.',
   keywords: 'AI search visibility, GEO, generative engine optimization, brand visibility, AI SEO, data-driven growth, ChatGPT visibility',
   metadataBase: new URL('https://skynexdigital.com'),
   openGraph: {
-    title: 'SKYNEX DIGITAL — AI Search Visibility & Data-Driven Growth',
-    description: 'We help brands get found in AI search engines. Monitor your visibility in ChatGPT, Perplexity, and Gemini — and turn data into growth.',
+    title: 'SKYNEX DIGITAL — AI Tools & Automation for Business Growth',
+    description: 'We build the AI tools and automations that help businesses grow. A growth consultancy in Vancouver, BC.',
     url: './',
     siteName: 'SKYNEX DIGITAL',
     locale: 'en-US',
@@ -33,8 +33,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SKYNEX DIGITAL — AI Search Visibility & Data-Driven Growth',
-    description: 'We help brands get found in AI search engines.',
+    title: 'SKYNEX DIGITAL — AI Tools & Automation for Business Growth',
+    description: 'We build the AI tools and automations that help businesses grow.',
   },
   alternates: {
     // Relative, so each page points to its own URL instead of the homepage
@@ -60,8 +60,19 @@ const organizationSchema = {
   name: 'SKYNEX DIGITAL',
   url: 'https://skynexdigital.com',
   logo: 'https://skynexdigital.com/images/SKYNEX_500_BLUE.png',
-  description: 'Data-driven growth consultancy specializing in AI search visibility (GEO/SEO), growth automation, and data analytics.',
+  description: 'Growth consultancy in Vancouver, BC that builds AI tools and automations for businesses: AI search visibility, ad automation, outreach, and data workflows.',
   email: 'hello@skynexdigital.com',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Vancouver',
+    addressRegion: 'BC',
+    addressCountry: 'CA',
+  },
+  founder: {
+    '@type': 'Person',
+    name: 'Hao Li',
+    url: 'https://haoli.ai',
+  },
   sameAs: [LINKEDIN_URL],
   knowsAbout: [
     'Generative Engine Optimization',
@@ -77,12 +88,12 @@ const organizationSchema = {
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  serviceType: 'AI Search Visibility & GEO Optimization',
+  serviceType: 'Growth consulting',
   provider: {
     '@type': 'Organization',
     name: 'SKYNEX DIGITAL',
   },
-  description: 'Monitor and optimize how your brand appears in AI search engines like ChatGPT, Perplexity, and Gemini. Generative Engine Optimization (GEO) combined with traditional SEO.',
+  description: 'AI search visibility, ad automation, outreach, and data and workflow automation for businesses.',
   areaServed: 'Worldwide',
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
@@ -129,7 +140,7 @@ const websiteSchema = {
   '@type': 'WebSite',
   name: 'SKYNEX DIGITAL',
   url: 'https://skynexdigital.com',
-  description: 'AI Search Visibility & Data-Driven Growth Consultancy',
+  description: 'AI Tools & Automation for Business Growth',
 };
 
 export default function RootLayout({

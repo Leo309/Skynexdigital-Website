@@ -9,6 +9,12 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 ::selection {
   background: #18181b;
   color: #fff;
@@ -16,12 +22,12 @@ body {
 
 @layer components {
   .container-page {
-    @apply max-w-4xl mx-auto px-6;
+    @apply max-w-5xl mx-auto px-6;
   }
 
   /* Prose for legal pages */
   .prose-custom {
-    @apply text-zinc-600 leading-relaxed;
+    @apply text-zinc-600 leading-relaxed max-w-3xl;
   }
   .prose-custom h2 {
     @apply text-lg font-semibold text-zinc-900 mt-10 mb-3;
