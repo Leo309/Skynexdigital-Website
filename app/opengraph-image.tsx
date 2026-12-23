@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og';
 
 export const runtime = 'edge';
 
-export const alt = 'SKYNEX DIGITAL — AI Search Visibility & Data-Driven Growth';
+export const alt = 'SKYNEX DIGITAL — AI Tools & Automation for Business Growth';
 export const size = {
   width: 1200,
   height: 630,
@@ -45,13 +45,13 @@ export default async function Image() {
           SKYNEX DIGITAL
         </div>
         <div style={{ fontSize: '56px', fontWeight: 'bold', lineHeight: 1.15, maxWidth: '900px' }}>
-          AI Search Visibility
+          AI Tools & Automation
         </div>
-        <div style={{ fontSize: '56px', fontWeight: 'bold', lineHeight: 1.15, color: '#71717a' }}>
-          & Data-Driven Growth
+        <div style={{ fontSize: '56px', fontWeight: 'bold', lineHeight: 1.15, color: '#a1a1aa' }}>
+          for Business Growth
         </div>
-        <div style={{ fontSize: '22px', marginTop: '32px', color: '#71717a', maxWidth: '700px' }}>
-          GEO · SEO · Growth Automation · Data Analytics
+        <div style={{ fontSize: '22px', marginTop: '32px', color: '#a1a1aa', maxWidth: '700px' }}>
+          Growth consultancy in Vancouver, BC
         </div>
       </div>
     ),

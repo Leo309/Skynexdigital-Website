@@ -18,13 +18,13 @@ export const metadata = {
   },
   title: {
     template: '%s | SKYNEX DIGITAL',
-    default: 'SKYNEX DIGITAL — AI Search Visibility & Data-Driven Growth',
+    default: 'SKYNEX DIGITAL — AI Tools & Automation for Business Growth',
   },
   description: 'Skynex Digital is a growth consultancy in Vancouver, BC. We help companies get found in AI search, automate their marketing, and put their data to use.',
   keywords: 'AI search visibility, GEO, generative engine optimization, brand visibility, AI SEO, data-driven growth, ChatGPT visibility',
   metadataBase: new URL('https://skynexdigital.com'),
   openGraph: {
-    title: 'SKYNEX DIGITAL — AI Search Visibility & Data-Driven Growth',
+    title: 'SKYNEX DIGITAL — AI Tools & Automation for Business Growth',
     description: 'We build the AI tools and automations that help businesses grow. A growth consultancy in Vancouver, BC.',
     url: './',
     siteName: 'SKYNEX DIGITAL',
@@ -33,7 +33,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SKYNEX DIGITAL — AI Search Visibility & Data-Driven Growth',
+    title: 'SKYNEX DIGITAL — AI Tools & Automation for Business Growth',
     description: 'We build the AI tools and automations that help businesses grow.',
   },
   alternates: {
@@ -60,7 +60,7 @@ const organizationSchema = {
   name: 'SKYNEX DIGITAL',
   url: 'https://skynexdigital.com',
   logo: 'https://skynexdigital.com/images/SKYNEX_500_BLUE.png',
-  description: 'Data-driven growth consultancy specializing in AI search visibility (GEO/SEO), growth automation, and data analytics.',
+  description: 'Growth consultancy in Vancouver, BC that builds AI tools and automations for businesses: AI search visibility, ad automation, outreach, and data workflows.',
   email: 'hello@skynexdigital.com',
   address: {
     '@type': 'PostalAddress',
@@ -140,7 +140,7 @@ const websiteSchema = {
   '@type': 'WebSite',
   name: 'SKYNEX DIGITAL',
   url: 'https://skynexdigital.com',
-  description: 'AI Search Visibility & Data-Driven Growth Consultancy',
+  description: 'AI Tools & Automation for Business Growth',
 };
 
 export default function RootLayout({
